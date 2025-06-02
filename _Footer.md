@@ -1,0 +1,1 @@
+* [Documentação do Projeto](https://github.com/csvinni/Smartplan/wiki/Documenta%C3%A7%C3%A3o#documenta%C3%A7%C3%A3o-do-projeto-projeto-smart-plan)
